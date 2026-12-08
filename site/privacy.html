@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>燃食日记 4.0 隐私政策</title>
+<style>
+:root{--fg:#1f2328;--muted:#59636e;--line:#d1d9e0;--bg:#ffffff;--accent:#0b6bcb;--soft:#f6f8fa}
+*{box-sizing:border-box}
+body{margin:0;background:var(--soft);color:var(--fg);
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+ line-height:1.75;font-size:16px}
+.wrap{max-width:820px;margin:0 auto;padding:32px 20px 64px}
+article{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:36px 40px;
+ box-shadow:0 1px 3px rgba(0,0,0,.04)}
+h1{font-size:26px;margin:0 0 8px;letter-spacing:-.2px}
+h2{font-size:19px;margin:34px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+h3{font-size:16px;margin:22px 0 8px}
+p{margin:10px 0}
+ul,ol{margin:10px 0;padding-left:26px}
+li{margin:5px 0}
+hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+code{background:var(--soft);padding:.15em .4em;border-radius:4px;font-size:.9em;
+ font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+strong{font-weight:600}
+.meta{color:var(--muted);font-size:14px;margin-bottom:6px}
+footer{margin-top:22px;color:var(--muted);font-size:13px;text-align:center}
+nav a{margin-right:16px}
+@media(max-width:640px){article{padding:24px 18px}.wrap{padding:16px 12px 40px}h1{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a href="./index.html">首页</a><a href="./privacy.html">隐私政策</a><a href="./terms.html">用户协议</a></nav>
+<article>
+<h1>燃食日记 4.0 隐私政策</h1>
+<p><strong>生效日期</strong>：2026 年 12 月 8 日</p>
+<p><strong>更新日期</strong>：2026 年 12 月 8 日</p>
+<p>本政策适用于「燃食日记 4.0（知味知行知轻重）」（以下简称"本应用"），包名 <code>com.example.caloriebalance4</code>。本应用由个人开发者<strong>林锦毅</strong>（以下简称"我们"）独立开发并提供，是一款运动饮食热量平衡记录工具。</p>
+<p>我们非常重视你的个人信息保护。请在使用本应用前仔细阅读本政策。<strong>你开始使用本应用，即表示你已理解并同意本政策。</strong></p>
+<hr>
+<h2>一、我们收集哪些信息</h2>
+<h3>1. 你主动提供的信息</h3>
+<table>
+<thead><tr><th>信息类型</th><th>具体内容</th><th>用途</th></tr></thead>
+<tbody>
+<tr><td>基础身体资料</td><td>身高、体重、年龄、性别、目标体重</td><td>计算基础代谢率（BMR）与每日热量目标</td></tr>
+<tr><td>饮食记录</td><td>食物名称、份量、热量、用餐时间</td><td>记录每日摄入，生成热量收支统计</td></tr>
+<tr><td>锻炼记录</td><td>运动类型、时长、消耗热量</td><td>记录每日消耗，生成热量收支统计</td></tr>
+</tbody></table>
+<p>以上信息<strong>仅存储在你的设备本地</strong>，我们不会上传至任何自有服务器。</p>
+<h3>2. 在你授权后使用的设备能力</h3>
+<table>
+<thead><tr><th>权限</th><th>触发时机</th><th>处理方式</th></tr></thead>
+<tbody>
+<tr><td>相机（<code>ohos.permission.CAMERA</code>）</td><td>你主动点击"拍照识别"</td><td>拍摄的食物照片会<strong>发送至 DeepSeek 服务用于识别食物与热量</strong>，识别完成后不在我们或 DeepSeek 侧留存</td></tr>
+<tr><td>麦克风（<code>ohos.permission.MICROPHONE</code>）</td><td>你主动点击"语音记餐"</td><td>录音<strong>发送至 DeepSeek 服务转为文字</strong>并解析为饮食记录，不上传原始音频用于其他用途</td></tr>
+<tr><td>加速度传感器（<code>ohos.permission.ACCELEROMETER</code>）</td><td>你开始"实时锻炼"</td><td>在<strong>本机</strong>处理，用于计步与运动强度（MET）估算，不上传</td></tr>
+<tr><td>活动识别（<code>ohos.permission.ACTIVITY_MOTION</code>）</td><td>你开始"实时锻炼"</td><td>在<strong>本机</strong>处理，用于区分静止/步行/跑步等状态，不上传</td></tr>
+<tr><td>健康数据（<code>ohos.permission.READ_HEALTH_DATA</code>）</td><td>你打开首页</td><td>读取华为手表经「运动健康」同步的<strong>当日日常活动汇总</strong>（步数、活动热量、运动时长、活动小时数），<strong>仅在本机界面展示，不上传、不写入、不共享</strong></td></tr>
+</tbody></table>
+<p>以上权限均为<strong>使用时申请、可随时拒绝</strong>。拒绝后对应功能不可用，但不影响其他功能。</p>
+<h3>3. 我们不收集的信息</h3>
+<p>我们<strong>不收集</strong>：通讯录、通话记录、短信、精确地理位置、相册全部照片、设备识别码（IMEI/OAID）、应用安装列表。</p>
+<p>我们<strong>不读取</strong>：心率、睡眠、血压、血氧等健康数据类型（本应用仅申请「日常活动数据（读）」一项）。</p>
+<h3>4. AI 教练对话</h3>
+<p>你在"AI 教练"中输入的对话内容会发送至 DeepSeek 服务以生成回复。请勿在对话中填写身份证号、银行卡号、住址等敏感个人信息。</p>
+<hr>
+<h2>二、第三方服务</h2>
+<table>
+<thead><tr><th>第三方</th><th>共享的信息</th><th>目的</th><th>其隐私政策</th></tr></thead>
+<tbody>
+<tr><td>深度求索（DeepSeek，<code>api.deepseek.com</code>）</td><td>你主动提交的食物照片、语音、AI 对话文本</td><td>食物识别、语音转写、AI 教练回复</td><td>https://www.deepseek.com/privacy</td></tr>
+<tr><td>华为运动健康（Health Service Kit）</td><td>无（仅由本应用<strong>读取</strong>你设备上的活动汇总数据）</td><td>提供日常活动数据</td><td>https://developer.huawei.com/consumer/cn/</td></tr>
+</tbody></table>
+<p><strong>本应用调用 DeepSeek 所需的 API Key 由你自行在应用内填写，仅保存在本机应用沙箱（Preferences）中，不会上传至我们的服务器。</strong></p>
+<p>除上述情形及法律法规要求外，我们<strong>不会向任何第三方出售、出租或提供</strong>你的个人信息。</p>
+<hr>
+<h2>三、信息的存储</h2>
+<ol>
+<li><strong>存储位置</strong>：全部数据存储在你的设备本地（本地数据库、应用首选项与应用沙箱文件），我们不自建服务器、不做云端备份。</li>
+<li><strong>存储期限</strong>：在你使用本应用期间持续保存；<strong>卸载本应用即删除全部数据</strong>。</li>
+<li><strong>传输安全</strong>：与第三方的通信均通过 HTTPS 加密传输。</li>
+</ol>
+<hr>
+<h2>四、你的权利</h2>
+<ul>
+<li><strong>撤回授权</strong>：设置 → 应用和元服务 → 燃食日记 → 权限管理，可随时关闭相机、麦克风、健康数据等权限。</li>
+<li><strong>查看与修改</strong>：在应用内"我的/资料"中查看和修改身体资料、目标。</li>
+<li><strong>删除数据</strong>：在应用内清空记录，或卸载应用以删除全部本地数据。</li>
+<li><strong>注销</strong>：本应用无账号体系，不存在账号注销问题；卸载即彻底清除。</li>
+</ul>
+<hr>
+<h2>五、未成年人保护</h2>
+<p>本应用不面向 14 周岁以下儿童。若你是未成年人，请在监护人指导下使用，并由监护人代为阅读同意本政策。</p>
+<hr>
+<h2>六、信息安全</h2>
+<p>我们采取本地隔离存储、权限最小化、HTTPS 传输等措施保护你的信息。但请理解，任何技术手段都无法保证绝对安全，请妥善保管你的设备与解锁凭证。</p>
+<hr>
+<h2>七、本政策的变更</h2>
+<p>本政策更新时，我们会在应用内以弹窗或页面提示的方式告知你，并更新文首的"更新日期"。若你不同意变更内容，请停止使用本应用。</p>
+<hr>
+<h2>八、联系我们</h2>
+<p>如对本政策有任何疑问、意见或投诉，可通过以下方式联系：</p>
+<ul>
+<li><strong>开发者</strong>：林锦毅</li>
+<li><strong>邮箱</strong>：【请填写你的常用邮箱】</li>
+<li><strong>响应时限</strong>：收到后 15 个工作日内答复</li>
+</ul>
+</article>
+<footer>燃食日记 4.0 · com.example.caloriebalance4</footer>
+</div>
+</body>
+</html>
